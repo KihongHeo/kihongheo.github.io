@@ -202,7 +202,7 @@ See <a href="https://prosys.kaist.ac.kr/members/">more</a>.
   {% if filtered != empty %}
     <li>
       {% for item in filtered %}
-      <a href="{{ item.link }}">{{ item.venue }}</a>{% if item.chair != nil %} ({{ item.chair }}){% endif %}{% if forloop.last %}{% else %},{% endif %} {{ item.title }}
+      {{ item.year }}: <a href="{{ item.link }}">{{ item.venue }}</a>{% if item.chair != nil %} ({{ item.chair }}){% endif %}{% if forloop.last %}{% else %},{% endif %}, {{ item.title }}
       {% endfor %}
     </li>
   {% endif %}

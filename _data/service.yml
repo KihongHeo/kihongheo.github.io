@@ -1,5 +1,17 @@
 - type: "Conference Organization"
   title: "PC member"
+  venue: "PLDI"
+  year: 2027
+  link: "https://pldi27.sigplan.org"
+
+- type: "Conference Organization"
+  title: "PC member"
+  venue: "PLDI (Workshop/Tutorial Co-Chair)"
+  year: 2027
+  link: "https://pldi27.sigplan.org"
+
+- type: "Conference Organization"
+  title: "PC member"
   venue: "FSE"
   year: 2027
   link: "https://conf.researchr.org/home/fse-2027"
@@ -7,7 +19,7 @@
 - type: "Editorial Board"
   title: "Associate Editor"
   venue: "ACM Transactions on Software Engineering and Methodology (TOSEM)"
-  year: "2025-2028"
+  year: "2025-present"
   link: "https://dl.acm.org/journal/tosem/editorial-board"
 
 - type: "Conference Organization"
