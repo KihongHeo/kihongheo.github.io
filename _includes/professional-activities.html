@@ -1,0 +1,29 @@
+<h4>Organizing Committees</h4>
+<ul>
+  {% assign organizers = site.data.service | where: "type", "Organization" | sort: "year" | reverse %}
+  {% for item in organizers %}
+    <li><a href="{{ item.link }}">{{ item.venue }} {{ item.year }}</a> &ndash; {{ item.title }}</li>
+  {% endfor %}
+</ul>
+
+<h4>Program Committees</h4>
+<ul>
+  {% assign reviews = site.data.service | where: "type", "Review" %}
+  {% assign years = reviews | map: "year" | uniq | sort | reverse %}
+  {% for year in years %}
+    {% assign yearly_reviews = reviews | where: "year", year %}
+    <li>{{ year }}:
+      {% for item in yearly_reviews %}
+        <a href="{{ item.link }}">{{ item.venue }}</a>{% if item.title %} ({{ item.title }}){% endif %}{% unless forloop.last %}, {% endunless %}
+      {% endfor %}
+    </li>
+  {% endfor %}
+</ul>
+
+<h4>Editorial Board</h4>
+<ul>
+  {% assign editors = site.data.service | where: "type", "Editorial Board" %}
+  {% for item in editors %}
+    <li><a href="{{ item.link }}">{{ item.venue }}</a> &ndash; {{ item.title }} ({{ item.year }})</li>
+  {% endfor %}
+</ul>

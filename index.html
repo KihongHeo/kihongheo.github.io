@@ -180,33 +180,8 @@ For more information about my research, see <a href="projects.html">projects</a>
 </ul>
 See <a href="https://prosys.kaist.ac.kr/members/">more</a>.
 
-{% assign year = 'now' | date: "%Y" %}
-{% assign next_year = year | plus: 2 %}
 <h3>Professional Activities</h3>
-<h5>Program Committee</h5>
-<ul>
-  {% for year in (2019..next_year) reversed %}
-  {% assign filtered = site.data.service | where_exp: "item", "item.year == year" | where_exp: "item", "item.type == 'Conference Organization'"%}
-  {% if filtered != empty %}
-    <li>{{ year }}:
-      {% for item in filtered %}
-        <a href="{{ item.link }}">{{ item.venue }}</a>{% if item.chair != nil %} ({{ item.chair }}){% endif %}{% if forloop.last %}{% else %},{% endif %}
-      {% endfor %}
-    </li>
-  {% endif %}
-  {% endfor %}
-</ul>
-<h5>Editorial Board</h5>
-<ul>
-  {% assign filtered = site.data.service | where_exp: "item", "item.type == 'Editorial Board'"%}
-  {% if filtered != empty %}
-    <li>
-      {% for item in filtered %}
-      {{ item.year }}: <a href="{{ item.link }}">{{ item.venue }}</a>{% if item.chair != nil %} ({{ item.chair }}){% endif %}{% if forloop.last %}{% else %},{% endif %}, {{ item.title }}
-      {% endfor %}
-    </li>
-  {% endif %}
-</ul>
+{% include professional-activities.html %}
 
 <h3>Awards</h3>
 <ul>

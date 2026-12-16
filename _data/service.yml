@@ -1,20 +1,23 @@
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "PLDI"
   year: 2027
-  link: "https://pldi27.sigplan.org"
+  link: "https://pldi27.sigplan.org/track/pldi-2027-papers"
 
-- type: "Conference Organization"
-  title: "PC member"
-  venue: "PLDI (Workshop/Tutorial Co-Chair)"
+- type: "Organization"
+  title: "Workshops and Tutorials Co-Chair"
+  venue: "PLDI"
   year: 2027
-  link: "https://pldi27.sigplan.org"
+  link: "https://pldi27.sigplan.org/committee/pldi-2027-PLDI-Workshops-workshop-and-tutorial-co-chairs"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "FSE"
   year: 2027
   link: "https://conf.researchr.org/home/fse-2027"
+
+- type: "Review"
+  venue: "ISSTA"
+  year: 2027
+  link: "https://conf.researchr.org/home/issta-2027"
 
 - type: "Editorial Board"
   title: "Associate Editor"
@@ -22,130 +25,113 @@
   year: "2025-present"
   link: "https://dl.acm.org/journal/tosem/editorial-board"
 
-- type: "Conference Organization"
-  title: "PC member"
-  chair: "PC Co-Chair"
+- type: "Review"
   venue: "SOAP"
+  title: "Co-Chair"
   year: 2025
   link: "https://pldi25.sigplan.org/home/SOAP-2025"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "ICSE"
   year: 2025
   link: "https://conf.researchr.org/home/icse-2025"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "APLAS"
   year: 2025
   link: "https://conf.researchr.org/home/aplas-2025"
 
-- type: "Conference Organization"
-  title: "Others"
+- type: "Organization"
+  title: "Artifact Evaluation Co-Chair"
   venue: "SAS"
-  chair: "AE Co-Chair"
   year: 2025
   link: "https://2025.splashcon.org/track/sas-2025-sas-artifact"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "ICSE"
   year: 2024
   link: "https://conf.researchr.org/home/icse-2024"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: OOPSLA
   year: 2024
   link: "https://2024.splashcon.org/track/splash-2024-oopsla"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "SAS"
   year: 2024
   link: "https://2024.splashcon.org/home/sas-2024"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "LCTES"
   year: 2024
   link: "https://pldi24.sigplan.org/home/LCTES-2024"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "PLDI"
   year: 2023
   link: "https://pldi23.sigplan.org"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "PLDI"
   year: 2022
   link: "https://pldi22.sigplan.org"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "POPL"
   year: 2022
   link: "https://popl22.sigplan.org"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "OOPSLA"
   year: 2022
   link: "https://2022.splashcon.org/track/splash-2022-oopsla"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "SAS"
   year: 2022
   link: "https://2022.splashcon.org/home/sas-2022"
 
-- type: "Conference Organization"
-  title: "Others"
-  venue: "FSE (SRC)"
+- type: "Review"
+  venue: "FSE"
+  title: "Student Research Competition"
   year: 2022
   link: "https://2022.esec-fse.org/track/fse-2022-student-research-competition"
 
-- type: "Conference Organization"
-  title: "Others"
-  venue: "ECOOP (Doctoral Symposium)"
+- type: "Review"
+  venue: "ECOOP"
+  title: "Doctoral Symposium"
   year: 2022
   link: "https://2022.ecoop.org/track/ecoop-2022-doctoral-symposium"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "APLAS"
   year: 2021
   link: "https://conf.researchr.org/home/aplas-2021"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "SYNT"
   year: 2021
   link: "https://workshops.inf.ed.ac.uk/SYNT2021/index.html"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "OCAML"
   year: 2021
   link: "https://icfp21.sigplan.org/home/ocaml-2021"
 
-- type: "Conference Organization"
-  title: "PC member"
+- type: "Review"
   venue: "TAPAS"
   year: 2020
   link: "https://2020.splashcon.org/home/tapas-2020"
 
-- type: "Conference Organization"
-  title: "Others"
-  venue: "PLDI (ERC)"
+- type: "Review"
+  venue: "PLDI"
+  title: "ERC"
   year: 2019
-  link: "https://conf.researchr.org/home/pldi-2019"
+  link: "https://pldi19.sigplan.org/committee/pldi-2019-papers-external-review-committee"
 
-- type: "Conference Organization"
-  title: "Others"
-  venue: "ICSE (Virtualization Committee)"
+- type: "Organization"
+  title: "Virtualization Committee"
+  venue: "ICSE"
   year: 2020
-  link: "https://2020.icse-conferences.org"
+  link: "https://2020.icse-conferences.org/track/icse-2020-virtualization"
